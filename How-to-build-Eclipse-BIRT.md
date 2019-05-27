@@ -16,13 +16,15 @@
 ### Step 3 - Download the BIRT source code
 * clone the github repository:
 
-    cd ~/git  
-    git clone git@github.com:Flugtiger/birt.git
+    ```
+    $> cd ~/git  
+    $> git clone git@github.com:Flugtiger/birt.git
+    ```
 
 ### Step 4 - Setup a toolchains.xml
 * Copy the file 'travis-maven-toolchain.xml' into '~/.m2' and rename it to 'toolchains.xml'
 * Edit your 'toolchains.xml' and change the path to the Java JDK according to the location of your local Java installation (JAVA_HOME) (step 1)
 
 ### Step 5 - Start the maven build
-    cd ~/git/birt  
-    mvn package -DskipTests
+    $> cd ~/git/birt  
+    $> mvn package -DskipTests
