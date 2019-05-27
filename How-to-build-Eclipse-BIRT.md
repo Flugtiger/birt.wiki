@@ -15,5 +15,6 @@
 
 ### Step 3 - Download the BIRT source code
 * clone the github repository:
-`cd ~/git
-git clone git@github.com:Flugtiger/birt.git`
+
+    cd ~/git  
+    git clone git@github.com:Flugtiger/birt.git
