@@ -39,9 +39,19 @@ After clicking 'Next>' you can now select the Eclipse BIRT project to be provisi
 </p>
 
 ### Step 6
-In the last step, you can alter the variables that are used during the provisioning of the IDE. To see all available variables, click 'show all variables' on the bottom left of the window. If you have already cloned the birt repository to your local drive, you can set the 'Git clone location rule' variable to the path of the repository on your local drive. This way, the installer does not clone the repository again, but uses the existing one. If you use this setting, please make sure that the repository is up to date, since the installer will redirect your IDE to the setup model file within this repository.
+Having chosen the project to be provisioned, you can alter the variables that are used during the provisioning of the IDE. To see all available variables, click 'Show all variables' on the bottom left of the window. If you have already cloned the birt repository to your local drive, you can set the 'Git clone location rule' variable to the path of the repository on your local drive. This way, the installer does not clone the repository again, but uses the existing one. If you use this setting, please make sure that the repository is up to date, since the installer will redirect your IDE to the setup model file within this repository.
 <p align="center">
   <a href="https://github.com/Flugtiger/birt/blob/flugtiger_master/docs/github_wiki/variables.png">
     <img src="https://github.com/Flugtiger/birt/blob/flugtiger_master/docs/github_wiki/variables.png" width="400" />
   </a>
 </p>
+When all variables match your needs, click 'Next>'.
+
+### Step 7
+The installer will now show you all tasks that are to be executed. Click 'Finish' to start the installation. The installer will now first download all plugins of your new Eclipse IDE and automatically start it afterwards. When your new IDE starts for the first time, it will execute a few remaining tasks of the provisioning process (eg. clone the git repo, import projects, download the target platform, etc.). This is indicated by two rotating arrows in the status line on the bottom edge of Eclipse together with a small progress bar. Give this process some time to finish (it can take up to 15 minutes). To see in detail what task is currently executed, click on the two rotating arrows.
+<p align="center">
+  <a href="https://github.com/Flugtiger/birt/blob/flugtiger_master/docs/github_wiki/startup_tasks.png">
+    <img src="https://github.com/Flugtiger/birt/blob/flugtiger_master/docs/github_wiki/startup_tasks.png" width="400" />
+  </a>
+</p>
+After all tasks have finished, you should have a ready to go Eclipse Installation, with all BIRT projects imported and without any compile errors left. You are now ready to make changes and add new features to BIRT.
